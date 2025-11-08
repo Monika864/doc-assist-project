@@ -1,0 +1,23 @@
+/* index.css */
+
+/* Reset browser defaults */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* Smooth font rendering */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f4f7f9;
+  color: #333;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Make links clean */
+a {
+  text-decoration: none;
+  color: inherit;
+}

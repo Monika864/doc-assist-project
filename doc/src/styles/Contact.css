@@ -1,0 +1,150 @@
+/* Contact.css */
+
+.contact-section {
+  padding: 60px 0;
+  background: #f9f9f9;
+  font-family: "Poppins", sans-serif;
+  width: 100%;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;   /* Make both sides equal height */
+  gap: 40px;
+  width: 100%;            /* Full width */
+  margin: 0;
+  flex-wrap: wrap;
+  background: #fff;
+  border-radius: 0;        /* No rounding since it spans full screen */
+  box-shadow: none;        /* Remove box shadow to avoid boxed look */
+  padding: 60px 80px;      /* Big padding for desktop spacing */
+  box-sizing: border-box;
+}
+
+/* Left side */
+.contact-info {
+  flex: 1;
+  min-width: 400px;
+  background: linear-gradient(135deg, #4a00e0, #8e2de2);
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.contact-title span {
+  color: #ffd600;
+}
+
+.contact-desc {
+  margin-bottom: 25px;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.info-details p {
+  margin: 12px 0;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Right side form */
+.contact-form {
+  flex: 1;
+  min-width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #8e2de2;
+  box-shadow: 0 0 8px rgba(142, 45, 226, 0.3);
+}
+
+.contact-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  background: #2196f3;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-btn:hover {
+  background: #1976d2;
+}
+
+/* Notification */
+.notification {
+  margin-top: 15px;
+  padding: 12px;
+  background: #e0ffe0;
+  color: #2e7d32;
+  border: 1px solid #81c784;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* Help section */
+.contact-help {
+  margin-top: 50px;
+  text-align: center;
+  font-size: 16px;
+  padding: 20px;
+}
+
+.contact-help h3 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.contact-help span {
+  font-weight: bold;
+  color: #1976d2;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .contact-container {
+    flex-direction: column;
+    padding: 40px 30px;
+  }
+
+  .contact-info,
+  .contact-form {
+    width: 100%;
+    min-width: auto;
+  }
+}

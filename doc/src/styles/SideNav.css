@@ -1,0 +1,22 @@
+.side-nav {
+  width: 220px;
+  background: #1f3c88;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding-top: 70px; /* space for top nav */
+  position: fixed;
+  height: 100%;
+}
+
+.side-nav a {
+  padding: 15px 20px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.side-nav a:hover {
+  background: #2575fc;
+}

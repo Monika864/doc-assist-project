@@ -1,0 +1,98 @@
+/* Full section styling */
+.about-section {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #74ebd5 0%, #ACB6E5 100%);
+  padding: 60px 40px;
+  animation: fadeInBg 1.5s ease-in-out;
+}
+
+/* Content box (now full width) */
+.about-content {
+  background: #ffffffdd;
+  backdrop-filter: blur(10px);
+  padding: 80px;
+  border-radius: 0; /* remove round corners for full screen effect */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  width: 100%;         /* full desktop width */
+  height: 100%;        /* full desktop height */
+  text-align: center;
+  animation: fadeInUp 1s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Heading */
+.about-title {
+  font-size: 50px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+.about-title span {
+  color: #3498db;
+}
+
+/* Paragraphs */
+.about-text {
+  margin-top: 20px;
+  font-size: 20px;
+  line-height: 1.9;
+  color: #333;
+  padding: 0 20%;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.about-text:hover {
+  transform: scale(1.02);
+  color: #2c3e50;
+}
+
+/* Button */
+/* Button */
+.about-btn {
+  margin: 40px auto 0;   /* centers horizontally */
+  padding: 15px 10px;
+  font-size: 16px;
+  font-weight: 600;
+  width: 250px;
+  color: #fff;
+  background: linear-gradient(135deg, #3498db, #2ecc71);
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;        /* makes margin auto work */
+}
+
+.about-btn:hover {
+  background: linear-gradient(135deg, #2ecc71, #3498db);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInBg {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
